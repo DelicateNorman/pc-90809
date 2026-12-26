@@ -1,0 +1,6 @@
+Smallest of 640 Bernstein coefficients 3706119991/22330474496000
+Budget vertex checks 243535
+Rejected malformed or false controls 6
+Spectral tests 1152 including equality within tolerance 232
+Projection tests 2304
+Rejected numerical controls 2
